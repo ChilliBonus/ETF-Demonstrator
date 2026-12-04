@@ -47,7 +47,7 @@ Besteuerung — was bei Gold einen spürbaren Unterschied macht.
 ## Ausprobieren
 
 **Online:** Jeder Push auf `main` geht über GitHub Actions automatisch nach
-GitHub Pages: <https://joniboni-91.github.io/ETF-Demonstrator/>. Dort lässt
+GitHub Pages: <https://chillibonus.github.io/ETF-Demonstrator/>. Dort lässt
 sich die App auch direkt als PWA installieren, auf dem iPhone über Teilen →
 „Zum Home-Bildschirm“.
 
